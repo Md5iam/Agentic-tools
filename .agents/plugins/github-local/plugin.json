@@ -1,0 +1,6 @@
+{
+  "name": "github-local",
+  "displayName": "GitHub MCP (Local)",
+  "description": "Workspace-local GitHub MCP server configuration connecting to GitHub's official Streamable HTTP endpoint via OAuth 2.0.",
+  "version": "1.0.0"
+}

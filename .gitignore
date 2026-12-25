@@ -1,0 +1,7 @@
+# Local MCP configs containing credentials/tokens
+.agents/plugins/**/mcp_config.json
+mcp_config.json
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
