@@ -1,0 +1,8 @@
+{
+  "name": "drawio-local",
+  "displayName": "draw.io MCP (Local)",
+  "description": "Workspace-local official draw.io (diagrams.net) MCP server (@drawio/mcp) for generating and opening diagrams.",
+  "version": "1.0.0",
+  "homepage": "https://github.com/jgraph/drawio-mcp",
+  "repository": "https://github.com/jgraph/drawio-mcp"
+}
